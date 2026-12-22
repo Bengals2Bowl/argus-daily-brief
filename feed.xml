@@ -14,7 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 21 Dec 2026 11:11:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:32:55 +0000</lastBuildDate>
+    <item>
+      <title>Argus Daily Brief — Tuesday, December 22: Keycloak auth bypass reportedly exploited, Okta ARTEX campaign</title>
+      <description><![CDATA[Critical Keycloak flaw reportedly exploited to hijack accounts, Okta ARTEX AI campaign against chipmakers and federal agencies, fake GitHub fixes pushing malware, and Anthropic down 4.24% on its first Nasdaq-100 day.]]></description>
+      <itunes:summary><![CDATA[Critical Keycloak flaw reportedly exploited to hijack accounts, Okta ARTEX AI campaign against chipmakers and federal agencies, fake GitHub fixes pushing malware, and Anthropic down 4.24% on its first Nasdaq-100 day.]]></itunes:summary>
+      <enclosure url="https://bengals2bowl.github.io/argus-daily-brief/episodes/argus-2026-12-22.mp3" length="7125516" type="audio/mpeg"/>
+      <guid isPermaLink="false">argus-daily-brief-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:26:20 -0500</pubDate>
+      <itunes:duration>9:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Argus Daily Brief — Monday, December 21: Anthropic joins Nasdaq-100 as Mitel deadline hits</title>
       <description><![CDATA[Anthropic joins the Nasdaq-100 on Dec. 21; JPMorgan estimates about $19B of index-fund buying — https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/<br>Anthropic will block pretraining research starting with its next Claude Opus model — https://arrow-ai.us/blog/ai-news-december-2026/<br>Anthropic Claude Code company sign-in via LLM gateway (Dec. 19 roundup) — https://arrow-ai.us/blog/ai-news-december-2026/<br>Google launches Gemini Helium, faster/cheaper model using 40%+ fewer output tokens — https://arrow-ai.us/blog/ai-news-december-2026/<br>OpenAI ChatGPT Voice gets live video with GPT-Live-1.2 — https://arrow-ai.us/blog/ai-news-december-2026/<br>Google December core update complete; AWS Bedrock adds Z.ai GLM 5.4; Meta releases Muse Glimmer 1.5 open-weight — https://arrow-ai.us/blog/ai-news-december-2026/<br>CISA adds 10 KEVs (8 Mitel MiCollab/MiVoice, 2 Acronis Backup); Mitel federal deadline Dec. 21, 2026 — https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog<br>Nemesiis (CVE-2026-142748) ASP.NET/IIS flaw under mass exploitation since Dec. 9; Microsoft observed self-propagating worm Dec. 15 — https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/<br>Markets Dec. 18: S&amp;P 500 +1.46% to 7,301.33, Dow +1.23%; Rubrik +9.67%, CrowdStrike +5.82%, Zscaler +5.78%, Anthropic +12.78%, Micron -6.22% — https://www.cnbc.com/markets/stock-market-news/]]></description>
